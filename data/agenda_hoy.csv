@@ -1,4 +1,14 @@
 match_id,liga,liga_id,fecha,saque_utc,local,visitante,descanso_desde,descanso_hasta
-1340527471,Bundesliga,67162,2026-11-27,19:30,Werder Bremen,Borussia Mönchengladbach,20:15,20:32
-1321459114,Ligue 1,52695,2026-11-27,19:45,Stade Brestois 29,Paris FC,20:30,20:47
-1325420519,Premier League,33973,2026-11-27,20:00,Nottingham Forest,Chelsea,20:45,21:02
+1340528322,Bundesliga,67162,2026-11-28,14:30,SC Paderborn 07,FC Schalke 04,15:15,15:32
+1340526620,Bundesliga,67162,2026-11-28,14:30,FC Koln,SV Elversberg,15:15,15:32
+1340525769,Bundesliga,67162,2026-11-28,14:30,Hamburger SV,Bayern Munich,15:15,15:32
+1340524918,Bundesliga,67162,2026-11-28,14:30,FSV Mainz 05,Union Berlin,15:15,15:32
+1325419668,Premier League,33973,2026-11-28,15:00,Manchester United,Brentford,15:45,16:02
+1325418817,Premier League,33973,2026-11-28,15:00,Leeds,Coventry,15:45,16:02
+1321457412,Ligue 1,52695,2026-11-28,16:15,Angers,Lens,17:00,17:17
+1340522365,Bundesliga,67162,2026-11-28,17:30,VfB Stuttgart,Eintracht Frankfurt,18:15,18:32
+1325417966,Premier League,33973,2026-11-28,17:30,Ipswich,Aston Villa,18:15,18:32
+1321463369,Ligue 1,52695,2026-11-28,19:45,Paris Saint Germain,Lorient,20:30,20:47
+1321462518,Ligue 1,52695,2026-11-28,19:45,Nice,Estac Troyes,20:30,20:47
+1321460816,Ligue 1,52695,2026-11-28,19:45,Le Mans,Lille,20:30,20:47
+1321459965,Ligue 1,52695,2026-11-28,19:45,LE Havre AC,Strasbourg,20:30,20:47
