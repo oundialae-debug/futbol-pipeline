@@ -1,1 +1,9 @@
-match_id,liga,saque_utc,local,visitante,descanso_desde,descanso_hasta
+match_id,liga,liga_id,fecha,saque_utc,local,visitante,descanso_desde,descanso_hasta
+1325428178,Premier League,33973,2026-12-02,19:30,Manchester City,Leeds,20:15,20:32
+1325427327,Premier League,33973,2026-12-02,19:30,Liverpool,Sunderland,20:15,20:32
+1325426476,Premier League,33973,2026-12-02,19:30,Hull City,Nottingham Forest,20:15,20:32
+1325424774,Premier League,33973,2026-12-02,19:30,Chelsea,Crystal Palace,20:15,20:32
+1325429029,Premier League,33973,2026-12-02,20:15,Newcastle United,Manchester United,21:00,21:17
+1325423923,Premier League,33973,2026-12-02,20:15,Brentford,Arsenal,21:00,21:17
+1325423072,Premier League,33973,2026-12-02,20:15,Bournemouth,Brighton,21:00,21:17
+1325422221,Premier League,33973,2026-12-02,20:15,Aston Villa,Everton,21:00,21:17
