@@ -1,3 +1,19 @@
 match_id,liga,liga_id,fecha,saque_utc,local,visitante,descanso_desde,descanso_hasta
-1340529173,Bundesliga,67162,2026-12-04,19:30,Bayern Munich,SC Paderborn 07,20:15,20:32
-1321471028,Ligue 1,52695,2026-12-04,19:45,Toulouse,Paris Saint Germain,20:30,20:47
+1325433284,Premier League,33973,2026-12-05,12:30,Chelsea,Liverpool,13:15,13:32
+1340534279,Bundesliga,67162,2026-12-05,14:30,Union Berlin,Hamburger SV,15:15,15:32
+1340533428,Bundesliga,67162,2026-12-05,14:30,FC Augsburg,FC Koln,15:15,15:32
+1340531726,Bundesliga,67162,2026-12-05,14:30,SC Freiburg,1899 Hoffenheim,15:15,15:32
+1340530875,Bundesliga,67162,2026-12-05,14:30,Bayer Leverkusen,Borussia Mönchengladbach,15:15,15:32
+1340530024,Bundesliga,67162,2026-12-05,14:30,RB Leipzig,FSV Mainz 05,15:15,15:32
+1325430731,Premier League,33973,2026-12-05,15:00,Aston Villa,Crystal Palace,15:45,16:02
+1325431582,Premier League,33973,2026-12-05,15:00,Bournemouth,Hull City,15:45,16:02
+1325435837,Premier League,33973,2026-12-05,15:00,Manchester United,Coventry,15:45,16:02
+1325434986,Premier League,33973,2026-12-05,15:00,Leeds,Ipswich,15:45,16:02
+1321465922,Ligue 1,52695,2026-12-05,16:15,Lille,Auxerre,17:00,17:17
+1340532577,Bundesliga,67162,2026-12-05,17:30,Eintracht Frankfurt,Werder Bremen,18:15,18:32
+1325437539,Premier League,33973,2026-12-05,17:30,Nottingham Forest,Brighton,18:15,18:32
+1321465071,Ligue 1,52695,2026-12-05,19:45,Lens,LE Havre AC,20:30,20:47
+1321470177,Ligue 1,52695,2026-12-05,19:45,Strasbourg,Lorient,20:30,20:47
+1321468475,Ligue 1,52695,2026-12-05,19:45,Paris FC,Le Mans,20:30,20:47
+1321467624,Ligue 1,52695,2026-12-05,19:45,Monaco,Angers,20:30,20:47
+1325432433,Premier League,33973,2026-12-05,20:00,Brentford,Manchester City,20:45,21:02
