@@ -1,4 +1,4 @@
-# Agenda del 2026-12-23
+# Agenda del 2026-12-24
 
 *Hoy no hay partidos de las seis ligas que cotizan tarjetas en vivo.*
 
